@@ -1,0 +1,24 @@
+html
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Мой сайт - {{ page.title }}</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="header.jpg" alt="Шапка сайта">
+    </header>
+    
+    {% include menu.html %}
+    
+    <main>
+        {{ content }}
+    </main>
+    
+    <footer>
+        <p>© Казанкина К.С.</p>
+    </footer>
+</body>
+</html>
